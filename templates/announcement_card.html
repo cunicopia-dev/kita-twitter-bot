@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+{{base_css}}
+.card {
+  width: 1200px; height: 675px;
+  background: {{ground_bg}};
+  color: {{ground_tx}};
+  font-family: Georgia, 'Times New Roman', serif;
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 80px 90px; box-sizing: border-box;
+}
+.eyebrow {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 28px; letter-spacing: 4px; text-transform: uppercase;
+  color: #8a8a8a; margin-bottom: 28px;
+}
+.title {
+  font-size: 64px; font-weight: 700; line-height: 1.12;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
+  overflow: hidden; margin-bottom: 30px;
+}
+.detail {
+  font-size: 32px; line-height: 1.45; color: #555;
+  display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical;
+  overflow: hidden; margin-bottom: 40px;
+}
+.footer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 24px; color: #999; letter-spacing: 2px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="eyebrow">{{eyebrow}}</div>
+  <div class="title">{{title}}</div>
+  <div class="detail">{{detail}}</div>
+  <div class="footer">{{footer}}</div>
+</div>
+</body>
+</html>
