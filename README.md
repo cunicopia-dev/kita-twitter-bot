@@ -115,3 +115,10 @@ pass the built client in.
   is controlled; set `0` to keep links out of text entirely.
 - **Templates can't invent.** Every caption value comes from the facts dict
   the card is built from, so post and image can never disagree.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+If you build on kita-twitter-bot, keep the NOTICE with your copy.
+
+kita-twitter-bot is part of [kita](https://github.com/cunicopia-dev/kita), a kit of small parts for building micro-SaaS.
